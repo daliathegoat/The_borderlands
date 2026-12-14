@@ -1,0 +1,83 @@
+body {
+   margin: 0;
+   padding: 0;
+   background-image: url(../../assets/img/Escalier\ d’institution\ abandonné\ en\ lumière\ froide.png);
+   background-size: cover;
+   background-position: center;
+   background-repeat: no-repeat;
+   height: 100vh;
+   font-family: Arial, sans-serif;
+   color: aliceblue;
+}
+
+.boite {
+     background-color: rgba(0, 20, 6, 0.975);
+    border: 2px solid #006f80;
+    padding: 10px 20px;
+    text-align: center;
+}
+.tag {
+    font-size: 20px;
+    color:#02a081;
+    font-weight: bold;
+    
+}
+
+p {
+    font-size: 15px;
+}
+.zone-secrete {
+    position: absolute;
+    top: 7vh;
+    left: 67vw;
+    width: 3vw;
+    height: 3vw;
+    cursor: pointer;
+    z-index: 67;
+}
+
+.boite-enigme {
+ display: none;
+    position: fixed;
+    top: 40%;
+    left: 38%;
+    background-color: rgb(50, 74, 71);
+    border: 10px color(srgb rgba(26, 80, 77, 0.819) green blue);
+    border-style: dotted;
+    border-color: rgb(138, 241, 232);
+    padding: 30px;
+    color: rgb(177, 236, 202);
+    text-align: center;
+    border-radius: 4%;
+    z-index: 1000;
+}
+
+.boite-enigme:target {
+    display: block;
+    }
+
+    .btn-valider {
+    display: none;
+    margin-left: 10px;
+    padding: 8px 16px;
+    background-color: rgb(127, 196, 182);
+    color: rgb(47, 45, 49);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    }
+    .champ-reponse:valid+.btn-valider {
+    display: inline-block;
+}
+.btn-fermer {
+     display: inline-block;
+    margin-top: 15px;
+    padding: 6px 14px;
+    background-color: rgba(20, 0, 5, 0.6);
+    color: #c0c0bf;
+    border: 1px solid #850101;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+}
+    

@@ -1,0 +1,84 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url(../../assets/img/0ab886cb-9b6f-4507-9e7c-3ee3131b41ee.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    color: rgb(219, 238, 255);
+}
+.boite {
+     background-color: rgba(0, 7, 15, 0.847);
+    border-bottom: 2px solid #30363d;
+    padding: 1px 20px;
+    text-align: center;
+}
+.titre {
+    font-size: 25px;
+}
+
+p {
+    font-size: 20px;
+}
+
+.zone-secrete-1 {
+    position: absolute;
+    top: 15vh;
+    left:21vw;
+    height: 3vw; 
+    width: 3vw;
+    cursor: pointer;
+    z-index: 999;
+}
+
+.zone-secrete-2 {
+    position: absolute;
+    top: 41vh;
+    left:72vw;
+    height: 3vw; 
+    width: 3vw;
+    cursor: pointer;
+    z-index: 999;
+}
+
+#enigme:target {
+    display: block;
+}
+
+.boite-enigme {
+    display: none;
+    background-color: rgb(33, 92, 144);
+    margin: 50px;
+    padding: 4vh;
+    top: 30vh;
+    left: 70vh;
+    position:fixed;
+    text-align: center;
+    border: 10px;
+    border-color: aliceblue;
+    border-style:dashed;
+}
+
+#enigme2:target {
+    display: block;
+}
+.btn-choix {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 20px;
+    background-color: rgb(177 236 202);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.btn-choix:hover {
+    background-color: rgb(12, 152, 191);
+}
+
+.btn-fermer {
+    color: rgb(177 236 202);
+  font-size: 18px;
+}

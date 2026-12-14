@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url(../../assets/img/Couloirs\ suspendus\ sous\ néons\ froids.png);
+    background-size: cover;
+    color: aliceblue;
+}
+
+.boite {
+    background-color: rgba(20, 0, 5, 0.975);
+    border: 2px solid #800020;
+    padding: 10px 20px;
+    text-align: center;
+}
+
+.tag {
+    color: #fc6c87;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+
+.zone-secrete {
+    position: absolute;
+    top: 95vh;
+    left: 11vw;
+    width: 3vw;
+    height: 3vw;
+    cursor: pointer;
+    z-index: 999;
+    color:rgb(59, 92, 125);
+}
+
+.boite-enigme {
+    display: none;
+    position: fixed;
+    top: 40%;
+    left: 39%;
+    width: 60%;
+    max-width: 550px;
+    background-color: rgba(25, 5, 10, 0.95);
+    border-radius: 15px;
+    padding: 30px;
+    color: #ffe5ec;
+    text-align: center;
+    z-index: 1000;
+}
+
+
+#enigme:target {
+    display: block;
+}
+
+.champ-reponse {
+    padding: 10px 14px;
+    font-size: 16px;
+    border: 2px solid #ff4d6d;
+    border-radius: 5px;
+    background-color: #1a0005;
+    color: white;
+    text-align: center;
+}
+
+
+.btn-valider {
+    display: none;
+    margin-left: 10px;
+    padding: 10px 18px;
+    background-color: #ff4d6d;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+
+.champ-reponse:valid+.btn-valider {
+    display: inline-block;
+}
+
+.btn-valider:hover {
+    background-color: white;
+    color: #ff4d6d;
+}
+
+.btn-fermer {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 6px 14px;
+    background-color: rgba(20, 0, 5, 0.6);
+    color: #ffe5ec;
+    border: 1px solid #ff4d6d;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.btn-fermer:hover {
+    background-color: #ff4d6d;
+    color: white;
+}

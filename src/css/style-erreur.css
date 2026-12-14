@@ -1,0 +1,31 @@
+body {
+    background-image: url(../../assets/img/Lasers.webp);
+    background-size: cover;
+    color: rgb(216, 0, 0);
+}
+
+.boite-erreur { 
+    position:fixed;
+    top: 40vh;
+    left: 30%;
+    width: 30%;
+    background-color: rgb(0, 0, 0);
+    border: 4px;
+    border-style: double;
+    border-color:aliceblue;
+    padding: 35px;
+    text-align: center;
+}
+
+.laser {
+    font-size: 30px;
+}
+
+.btn-ressayer {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: hsl(0, 98%, 36%);
+    color:rgb(0, 0, 0);
+    font-weight: bold;
+    border-radius:5px;
+}
