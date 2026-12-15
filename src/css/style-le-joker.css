@@ -1,0 +1,106 @@
+body {
+    background-image: url(../../assets/img/Media.jpg);
+    background-size: cover;
+}
+
+.boite {
+    background-color: rgba(27, 213, 255, 0.441);
+    border: 2px solid #7fed9c;
+    padding: 10px 20px;
+    text-align: center;
+    color: aliceblue;
+}
+.titre {
+    font-size: 25px;
+}
+
+h2 {
+    font-size: 2vw;
+    color: #0d1117;
+}
+p {
+    font-size: 25px;
+    color: #000000;
+}
+
+.zone-secrete {
+    position: absolute;
+    top: 65vh;
+    left:42vw;
+    height: 8vw; 
+    width: 15vw;
+    cursor: pointer;
+}
+
+
+#enigme:target {
+    display: block;
+}
+
+.boite-enigme {
+    display: none;
+    background-color: rgba(113, 177, 190, 0.562);
+    margin: 50px;
+    padding:7vh;
+    top: 30vh;
+    left: 70vh;
+    position:fixed;
+    text-align: center;
+    border: 10px;
+    border-color: rgb(31, 158, 48);
+    border-style:double;
+    border-radius: 1vw;
+}
+
+.btn-choix {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 20px;
+    background-color: rgba(95, 154, 202, 0.804);
+    color: rgb(254, 255, 177);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.btn-choix:hover {
+    background-color: rgb(12, 152, 191);
+}
+
+.btn-fermer {
+    color: rgb(0, 201, 17);
+    margin-top: 15px;
+    padding: 6px 14px;
+    background-color: rgba(20, 0, 5, 0.6);
+    border: 2px solid #b90404;
+    text-decoration: none;
+    border-radius: px;
+    font-size: 20px;
+}
+
+.boitier-cables {
+    background-color: #0d1117;
+    border: 2px solid #444;
+    padding: 15px;
+    width: 220px;
+    margin: 15px auto;
+    border-radius: 5px;
+}
+
+.fil {
+    display: block;
+    height: 12px;
+    width: 100%;
+    margin: 14px 0;
+    border-radius: 6px;
+}
+
+.fil:hover {
+    box-shadow: 0 0 10px white;
+}
+
+.fil-bleu  { background-color: #2243ff; }
+.fil-rouge { background-color: #ff0000; }
+.fil-vert  { background-color: #41e600; }
+.fil-jaune  { background-color:#e2e600; }
+

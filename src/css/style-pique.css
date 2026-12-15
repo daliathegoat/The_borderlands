@@ -1,0 +1,80 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url(../../assets/img/Couloir\ désert\,\ appartement\ 703.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    color: rgb(219, 238, 255);
+}
+.boite {
+    background-color: rgba(75, 142, 163, 0.578);
+    border: 2px solid #5a8002;
+    padding: 10px 20px;
+    text-align: center;
+}
+.titre {
+    font-size: 25px;
+}
+
+p {
+    font-size: 20px;
+}
+
+.zone-secrete {
+    position: absolute;
+    top: 53vh;
+    left:49vw;
+    height: 3vw; 
+    width: 3vw;
+    cursor: pointer;
+}
+
+
+#enigme:target {
+    display: block;
+}
+
+.boite-enigme {
+    display: none;
+    background-color: rgb(77, 111, 141);
+    margin: 50px;
+    padding: 4vh;
+    top: 30vh;
+    left: 70vh;
+    position:fixed;
+    text-align: center;
+    border: 10px;
+    border-color: rgb(117, 150, 109);
+    border-style:dashed;
+    border-radius: 3vw;
+}
+
+.btn-choix {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 20px;
+    background-color: rgba(95, 154, 202, 0.804);
+    color: rgb(254, 255, 177);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.btn-choix:hover {
+    background-color: rgb(12, 152, 191);
+}
+
+.btn-fermer {
+    color: rgb(177 236 202);
+  font-size: 18px;  display: inline-block;
+    margin-top: 15px;
+    padding: 6px 14px;
+    background-color: rgba(20, 0, 5, 0.6);
+    border: 2px solid #b1fcbcb3;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+}
